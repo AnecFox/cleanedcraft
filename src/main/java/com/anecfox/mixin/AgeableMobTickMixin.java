@@ -7,8 +7,6 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-import java.util.Random;
-
 import static com.anecfox.GenderUtilities.getRandomGenderForMob;
 import static com.anecfox.GenderUtilities.containsGenderTag;
 
@@ -19,6 +17,7 @@ public class AgeableMobTickMixin {
     private boolean hasCheckedTags = false;
 
     @Inject(method = "aiStep", at = @At("HEAD"))
+    @SuppressWarnings("resource")
     private void checkAndAssignTagsOnFirstTick(CallbackInfo ci) {
         if (this.hasCheckedTags) {
             return;
@@ -27,7 +26,7 @@ public class AgeableMobTickMixin {
         var ageableMob = (AgeableMob) (Object) this;
 
         if (!ageableMob.level().isClientSide() && !containsGenderTag(ageableMob.entityTags().toString())) {
-            ageableMob.addTag(getRandomGenderForMob((Random) ageableMob.getRandom()));
+            ageableMob.addTag(getRandomGenderForMob(ageableMob));
             hasCheckedTags = true;
         }
     }

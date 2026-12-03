@@ -6,6 +6,8 @@ import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.alchemy.PotionContents;
+import net.minecraft.world.item.alchemy.Potions;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
@@ -38,7 +40,7 @@ public class PlayerInventoryFilterMixin {
                 } else if (stack.isEnchanted()) {
                     stack.remove(DataComponents.ENCHANTMENTS);
                 } else if (stack.is(Items.POTION)) {
-                    stack.remove(DataComponents.POTION_CONTENTS);
+                    stack.set(DataComponents.POTION_CONTENTS, new PotionContents(Potions.WATER));
                 }
             }
         }
