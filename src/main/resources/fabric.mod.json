@@ -8,8 +8,9 @@
 		"AnecFox"
 	],
 	"contact": {
-		"email": "anecfox@gmail.com",
-		"sources" : "https://github.com/AnecFox/cleanedcraft"
+		"homepage": "https://modrinth.com/mod/cleanedcraft",
+		"sources" : "https://github.com/AnecFox/cleanedcraft",
+		"email": "anecfox@gmail.com"
 	},
 	"license": "MIT",
 	"icon": "assets/cleanedcraft/icon.png",
@@ -23,7 +24,7 @@
 		"cleanedcraft.mixins.json"
 	],
 	"depends": {
-		"fabricloader": ">=0.19.5",
+		"fabricloader": ">=0.20.1",
 		"minecraft": "~26.3",
 		"java": ">=25",
 		"fabric-api": "*"

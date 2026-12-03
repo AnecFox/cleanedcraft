@@ -7,6 +7,8 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
+import java.util.Random;
+
 import static com.anecfox.GenderUtilities.getRandomGenderForMob;
 import static com.anecfox.GenderUtilities.containsGenderTag;
 
@@ -25,7 +27,7 @@ public class AgeableMobTickMixin {
         var ageableMob = (AgeableMob) (Object) this;
 
         if (!ageableMob.level().isClientSide() && !containsGenderTag(ageableMob.entityTags().toString())) {
-            ageableMob.addTag(getRandomGenderForMob());
+            ageableMob.addTag(getRandomGenderForMob((Random) ageableMob.getRandom()));
             hasCheckedTags = true;
         }
     }

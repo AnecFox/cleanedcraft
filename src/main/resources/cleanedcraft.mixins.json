@@ -6,11 +6,13 @@
     "AgeableMobTickMixin",
     "AnimalBreedInitiativeFilterMixin",
     "AnimalBreedMixin",
+    "AnvilMenuMixin",
     "BrushItemMixin",
     "CamelBreedMixin",
     "ChickenEggBlockingMixin",
     "CreativeMenuTransformerMixin",
     "EndNoDragonFightMixin",
+    "FrogBreedMixin",
     "GlobalSomeMobsBabiesSpawnRelocatorMixin",
     "MobAttackMixin",
     "MobFilterMixin",
@@ -19,8 +21,8 @@
     "PlayerInventoryFilterMixin",
     "PumpkinCarveBlockMixin",
     "ReplacingBannedBlocksInLevelChunkSectionsMixin",
+    "ScaleAgeableMobsByGenderMixin",
     "ServerLevelBirthMixin",
-    "SmallerFemaleAnimals",
     "VillagerBreedMixin"
   ],
   "injectors": {
