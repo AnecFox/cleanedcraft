@@ -25,6 +25,7 @@ public class PlayerInventoryFilterMixin {
     public Player player;
 
     @Inject(method = "tick", at = @At("HEAD"))
+    @SuppressWarnings("resource")
     private void onInventoryTick(CallbackInfo ci) {
         if (this.player.level().isClientSide()) {
             return;
