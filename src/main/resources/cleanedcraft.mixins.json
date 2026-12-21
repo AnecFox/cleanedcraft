@@ -25,7 +25,8 @@
     "ReplacingBannedBlocksInLevelChunkSectionsMixin",
     "ScaleAgeableMobsByGenderMixin",
     "ServerLevelBirthMixin",
-    "VillagerBreedMixin"
+    "VillagerBreedMixin",
+    "WolfBreedMixin"
   ],
   "injectors": {
     "defaultRequire": 1

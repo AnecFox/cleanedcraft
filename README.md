@@ -9,10 +9,17 @@ A Fabric mod that redefines vanilla survival by removing hostile and magic eleme
 ---
 
 ## 🛠️ Technical Details
-- **Supported Minecraft versions:** `26.4`, `26.3`, `26.2`
+- **Supported Minecraft versions:** `26.4.1`, `26.4`, `26.3`, `26.2`
 - **Mod Loader:** Fabric
 - **Fabric Loader:** `0.20.1`
-- **Fabric API:** `0.169.2+26.4` for `26.4`, `0.169.0+26.3` for `26.3`, `0.161.0+26.2` for `26.2`
+- **Fabric API:** see the table
+
+| Minecraft version | Fabric API version |
+|:------------------|:-------------------|
+| **26.4.1**            | `0.170.0+26.4.1`   |
+| **26.4**              | `0.169.4+26.4`     |
+| **26.3**              | `0.170.0+26.3`     |
+| **26.2**              | `0.161.2+26.2`     |
 
 ---
 
@@ -25,7 +32,7 @@ A Fabric mod that redefines vanilla survival by removing hostile and magic eleme
 | **Weapons**        | Swords, spears, arrows, crossbow, mace                           |
 | **Enchanting**     | Enchanting table, enchanted books, anvil enchanting              |
 | **Potion brewing** | Brewing stand, potions                                           |
-| **No xp cost** | Now you can fix your tools by anvil without xp!                                                                                                                                |
+| **No xp cost**     | Now you can fix your tools by anvil without xp!                  |
 
 ### ➕ New Additions
 | Feature                     | Description                                                                                                                                                                    |
@@ -53,7 +60,7 @@ The following mobs are now completely **neutral and peaceful**:
 | **Gunpowder** from sulfur, coal and bone meal               | ![](.github/images/features/gunpowder-craft.png)                                     |
 | **Phantom membrane** from shulker shell, leather and string | ![](.github/images/features/phantom-membrane-craft.png)                              |
 | **Shulkers** can be brushed                                 | ![](.github/images/features/shulker-brushing.png)                                    |
-| **Anvil** using no longer needs xp | ![](.github/images/features/no-anvil-xp-cost.png)|
+| **Anvil** using no longer needs xp                          | ![](.github/images/features/no-anvil-xp-cost.png)                                    |
 ---
 
 ## ⚙️ Installation
